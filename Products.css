@@ -1,0 +1,316 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+/* CONTAINER */
+.container {
+  width: 90%;
+  margin: auto;
+  padding: 40px 0;
+}
+/* HEADING */
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  font-family: "jost",sans-serif;
+  font-weight: 600;
+}
+.title{
+  margin-top: 30px;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #999;
+  font-family: "jost",sans-serif;
+}
+/* GRID */
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+/* CARD */
+.card {
+  padding: 15px;
+
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+/* IMAGE BOX */
+.img-box {
+  position: relative;
+  overflow: hidden;
+}
+/* IMAGES */
+.img-box img {
+  width: 100%;
+  display: block;
+  transition: 0.4s ease;
+}
+/* SECOND IMAGE */
+.img2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+/* HOVER IMAGE CHANGE */
+.card:hover .img1 {
+  opacity: 0;
+}
+.card:hover .img2 {
+  opacity: 1;
+}
+/* ICONS (hidden by default) */
+.icons {
+  position: absolute;
+  top: 10px;
+  right: -60px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: 0.3s;
+  opacity: 0;
+}
+.icons i {
+  background: #fff;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.icons i:hover {
+  background: #ef3153;
+  color: white;
+}
+/* SHOW ICONS ON HOVER */
+.card:hover .icons {
+  right: 10px;
+  opacity: 1;
+}
+/* ADD TO CART (hidden by default) */
+.cart-btn {
+  position: absolute;
+  bottom: -60px;
+  left: 0;
+  width: 100%;
+  background: #ef3153;
+  color: white;
+  padding: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  opacity: 0;
+}
+.cart-btn:hover{
+  background-color: black;
+}
+/* SHOW BUTTON ON HOVER */
+.card:hover .cart-btn {
+  bottom: 0;
+  opacity: 1;
+}
+/* TEXT */
+.name {
+  margin: 12px 0 6px;
+  font-size: 14px;
+  font-family: "jost",sans-serif;
+  font-weight: 500;
+}
+.name:hover{
+    color: #ef3153;
+    cursor: pointer;
+}
+.stars {
+  color: orange;
+  font-size: 14px;
+}
+.price {
+  color: #555;
+  font-weight: bold;
+  margin-top: 5px;
+  font-size: 14px;
+}
+.old-price {
+  text-decoration: line-through;
+  color: gray;
+  margin-right: 5px;
+}
+
+
+/* =========================================
+   1024px SCREEN
+========================================= */
+@media screen and (max-width:1024px){
+
+  .container{
+    width: 95%;
+    padding: 35px 0;
+  }
+
+  .heading{
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .products{
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+  }
+
+  .card{
+    padding: 12px;
+  }
+
+  .icons i{
+    padding: 9px;
+    font-size: 15px;
+  }
+
+}
+
+
+/* =========================================
+   768px SCREEN
+========================================= */
+@media screen and (max-width:768px){
+
+  .container{
+    width: 95%;
+    padding: 30px 0;
+  }
+
+  .heading{
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .title{
+    font-size: 12px;
+    margin-top: 20px;
+  }
+
+  .products{
+    grid-template-columns: repeat(2,1fr);
+    gap: 18px;
+  }
+
+  .card{
+    padding: 10px;
+  }
+
+  .name{
+    font-size: 13px;
+  }
+
+  .price{
+    font-size: 13px;
+  }
+
+  .stars{
+    font-size: 13px;
+  }
+
+  /* ICONS ALWAYS VISIBLE */
+  .icons{
+    right: 10px;
+    opacity: 1;
+  }
+
+  .icons i{
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  /* BUTTON ALWAYS VISIBLE */
+  .cart-btn{
+    bottom: 0;
+    opacity: 1;
+    padding: 10px;
+    font-size: 13px;
+  }
+
+}
+
+
+/* =========================================
+   480px SCREEN
+========================================= */
+@media screen and (max-width:480px){
+
+  .container{
+    width: 100%;
+    padding: 25px 10px;
+  }
+
+  .heading{
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .title{
+    font-size: 11px;
+    margin-top: 15px;
+  }
+
+  .products{
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card{
+    padding: 8px;
+  }
+
+  .img-box img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .name{
+    font-size: 13px;
+    margin: 10px 0 5px;
+  }
+
+  .stars{
+    font-size: 12px;
+  }
+
+  .price{
+    font-size: 13px;
+  }
+
+  .old-price{
+    font-size: 12px;
+  }
+
+  .icons{
+    top: 8px;
+    right: 8px;
+    gap: 8px;
+    opacity: 1;
+  }
+
+  .icons i{
+    padding: 7px;
+    font-size: 13px;
+  }
+
+  .cart-btn{
+    position: static;
+    margin-top: 10px;
+    padding: 10px;
+    font-size: 12px;
+    opacity: 1;
+  }
+
+}

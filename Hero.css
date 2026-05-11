@@ -1,0 +1,274 @@
+.hero{
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+/* Image */
+.hero-image{
+  width: 100px;
+  object-fit: cover;
+}
+/* Text Overlay */
+.hero-content{
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -20%);
+  text-align: center;
+  color: #222;
+  max-width: 700px;
+}
+
+.hero-content h1{
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.hero-content p{
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+/* Button */
+.shop-button{
+  padding: 12px 30px;
+  background: #ff4d8d;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.shop-button:hover{
+  background: #e41f64;
+}
+/* ===== Responsive Hero Section ===== */
+
+/* For tablets and small laptops */
+@media (max-width: 1024px) {
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .shop-button {
+    padding: 10px 25px;
+    font-size: 15px;
+  }
+}
+
+/* For tablets in portrait mode and larger mobiles */
+@media (max-width: 768px) {
+  .hero-content {
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -20%);
+    padding: 0 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-content p {
+    font-size: 15px;
+  }
+
+  .shop-button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+/* For small mobile devices */
+@media (max-width: 480px) {
+  .hero-content {
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -20%);
+    padding: 0 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 24px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .shop-button {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+  .hero-image {
+    width: 80px; /* adjust image size on small screens */
+  }
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+/* IMAGE */
+.hero-image{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* CONTENT */
+.hero-content{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #222;
+  width: 90%;
+  max-width: 700px;
+  z-index: 2;
+}
+
+.hero-content h1{
+  font-size: 55px;
+  margin-bottom: 18px;
+  line-height: 1.2;
+  font-family: "jost",sans-serif;
+}
+
+.hero-content p{
+  font-size: 18px;
+  margin-bottom: 28px;
+  line-height: 1.6;
+  font-family: "jost",sans-serif;
+}
+
+/* BUTTON */
+.shop-button{
+  padding: 14px 32px;
+  background: #ff4d8d;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.shop-button:hover{
+  background: #e41f64;
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   1024px SCREEN
+========================================= */
+@media screen and (max-width:1024px){
+
+  .hero{
+    height: 85vh;
+  }
+
+  .hero-content{
+    max-width: 600px;
+  }
+
+  .hero-content h1{
+    font-size: 42px;
+  }
+
+  .hero-content p{
+    font-size: 16px;
+    margin-bottom: 24px;
+  }
+
+  .shop-button{
+    padding: 12px 28px;
+    font-size: 15px;
+  }
+
+}
+
+
+/* =========================================
+   768px SCREEN
+========================================= */
+@media screen and (max-width:768px){
+
+  .hero{
+    height: 75vh;
+  }
+
+  .hero-content{
+    width: 95%;
+    padding: 0 15px;
+  }
+
+  .hero-content h1{
+    font-size: 34px;
+    margin-bottom: 14px;
+  }
+
+  .hero-content p{
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+
+  .shop-button{
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================
+   480px SCREEN
+========================================= */
+@media screen and (max-width:480px){
+
+  .hero{
+    height: 65vh;
+  }
+
+  .hero-content{
+    width: 100%;
+    padding: 0 18px;
+  }
+
+  .hero-content h1{
+    font-size: 25px;
+    line-height: 1.3;
+    margin-bottom: 12px;
+  }
+
+  .hero-content p{
+    font-size: 13px;
+    margin-bottom: 18px;
+    line-height: 1.5;
+  }
+
+  .shop-button{
+    padding: 9px 20px;
+    font-size: 13px;
+    border-radius: 25px;
+  }
+
+}

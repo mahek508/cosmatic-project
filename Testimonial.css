@@ -1,0 +1,245 @@
+.testimonial{
+    padding: 140px 20px;
+    text-align: center;
+}
+.small-title{
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-family: "jost",sans-serif;
+    color: #888;
+}
+.testimonial h2{
+    font-size: 40px;
+    font-family: "jost",sans-serif;
+    margin: 10px 0 20px;
+}
+.quote{
+    font-size: 34px;
+    color: #999;
+    margin-bottom: 15px;
+}
+.testimonial-box{
+    position: relative;
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.content{
+    max-width: 720px;
+}
+.content p{
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.71em;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    font-weight: 600;
+    color: #999;
+    font-family: "jost",sans-serif;
+}
+.content h4{
+    margin-top: 25px;
+    color: #e91c60;
+    font-family: "jost",sans-serif;
+    padding: 0px 0px 4px 0px;
+    cursor: pointer;
+}
+.content h4:hover{
+    color: #000;
+    transition: 0.3s;
+}
+.content span{
+    font-size: 13px;
+    color: #999;
+    letter-spacing: 1px;
+    font-family: "jost",sans-serif;
+}
+.nav{
+
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    display: flex;
+    background: transparent;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+.nav svg{
+    font-size: 18px;
+}
+.nav .left{
+    left: 70px;
+}
+.nav .right{
+    right: 70px;
+}
+.testimonial-box:hover .nav{
+    opacity: 1;
+    visibility: visible;
+}
+.nav:hover{
+    color: #ec165d;
+}
+
+/* =========================================
+   1024px SCREEN
+========================================= */
+@media screen and (max-width:1024px){
+
+  .testimonial{
+    padding: 100px 20px;
+  }
+
+  .testimonial h2{
+    font-size: 34px;
+  }
+
+  .quote{
+    font-size: 28px;
+  }
+
+  .testimonial-box{
+    max-width: 700px;
+  }
+
+  .content{
+    max-width: 650px;
+  }
+
+  .content p{
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+}
+
+
+/* =========================================
+   768px SCREEN
+========================================= */
+@media screen and (max-width:768px){
+
+  .testimonial{
+    padding: 80px 15px;
+  }
+
+  .small-title{
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .testimonial h2{
+    font-size: 28px;
+    margin: 8px 0 18px;
+  }
+
+  .quote{
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  .testimonial-box{
+    max-width: 100%;
+    padding: 0 20px;
+  }
+
+  .content{
+    max-width: 100%;
+  }
+
+  .content p{
+    font-size: 14px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+  }
+
+  .content h4{
+    margin-top: 20px;
+    font-size: 16px;
+  }
+
+  .content span{
+    font-size: 12px;
+  }
+
+  /* NAV BUTTONS */
+  .nav{
+    width: 28px;
+    padding: 4px;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav svg{
+    font-size: 16px;
+  }
+
+}
+
+
+/* =========================================
+   480px SCREEN
+========================================= */
+@media screen and (max-width:480px){
+
+  .testimonial{
+    padding: 60px 10px;
+  }
+
+  .small-title{
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .testimonial h2{
+    font-size: 22px;
+    margin: 6px 0 15px;
+  }
+
+  .quote{
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .testimonial-box{
+    padding: 0 10px;
+    flex-direction: column;
+  }
+
+  .content p{
+    font-size: 13px;
+    line-height: 1.7;
+    letter-spacing: 0.3px;
+    margin-top: 15px;
+  }
+
+  .content h4{
+    font-size: 15px;
+    margin-top: 18px;
+  }
+
+  .content span{
+    font-size: 11px;
+  }
+
+  /* NAV */
+  .nav{
+    width: 26px;
+    padding: 3px;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav svg{
+    font-size: 14px;
+  }
+
+}

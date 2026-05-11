@@ -1,0 +1,291 @@
+.news-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  margin-bottom: 90px;
+  text-align: center;
+}
+
+.small-title {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #999;
+  font-family: "jost",sans-serif;
+}
+
+.news-wrapper h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-family: "jost",sans-serif;
+}
+
+/* SLIDER */
+.slider-box {
+  position: relative;
+  overflow: hidden;        /* 🔥 IMPORTANT */
+  cursor: grab;
+}
+
+.slider-box:active {
+  cursor: grabbing;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+/* CARD */
+.news-card {
+  flex: 0 0 33.3333%;
+  max-width: 33.33%;
+  padding: 0 10px;
+  box-sizing: border-box;
+  text-align: left;
+   cursor: pointer;
+}
+
+/* IMAGE */
+.img-wrap {
+  overflow: hidden;
+}
+
+.img-wrap img {
+  width: 100%;
+  display: block;
+  transition: transform 0.4s ease;
+   cursor: pointer;
+}
+
+/* IMAGE HOVER UP */
+.news-card:hover img {
+  transform: translateY(-10px) scale(1.05);
+}
+
+/* TEXT */
+.date {
+  font-size: 15px;
+  color: #888;
+  margin: 10px 0;
+  font-family:"jost",sans-serif ;
+   cursor: pointer;
+}
+
+.news-card h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-family:"jost",sans-serif ;
+  cursor: pointer;
+  letter-spacing: 0.56px;
+}
+.news-card h3:hover{
+  color: #ef3153;
+}
+
+.desc {
+  font-size: 15px;
+  color: #777;
+  font-family:"jost",sans-serif ;
+  letter-spacing: 1px;
+   cursor: pointer;
+}
+
+/* NAV BUTTONS */
+.nav-btn {
+  position: absolute;
+  top: 40%;
+  width: 32px;
+  height: 32px;
+  background: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+  z-index: 10;
+  border: 1px #999 solid;
+}
+
+.nav-btn svg {
+  font-size: 25px;
+}
+
+/* POSITIONS */
+.nav-btn.left {
+  left:1px;
+}
+
+.nav-btn.right {
+  right: 1px;
+}
+
+/* SHOW ON HOVER */
+.slider-box:hover .nav-btn {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* BUTTON HOVER */
+.nav-btn:hover {
+  background: #fff;
+  color: #ef3153;
+}
+
+/* =========================================
+   1024px SCREEN
+========================================= */
+@media screen and (max-width:1024px){
+
+  .news-wrapper{
+    max-width: 95%;
+    margin-bottom: 70px;
+  }
+
+  .news-wrapper h2{
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .news-card{
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .news-card h3{
+    font-size: 15px;
+  }
+
+  .desc{
+    font-size: 14px;
+  }
+
+}
+
+
+/* =========================================
+   768px SCREEN
+========================================= */
+@media screen and (max-width:768px){
+
+  .news-wrapper{
+    width: 95%;
+    margin-bottom: 60px;
+  }
+
+  .small-title{
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .news-wrapper h2{
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .slider-track{
+    gap: 0;
+  }
+
+  .news-card{
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0 5px;
+  }
+
+  .img-wrap img{
+    border-radius: 4px;
+  }
+
+  .date{
+    font-size: 14px;
+    margin: 8px 0;
+  }
+
+  .news-card h3{
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .desc{
+    font-size: 14px;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+  }
+
+  .nav-btn{
+    width: 30px;
+    height: 30px;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .nav-btn svg{
+    font-size: 20px;
+  }
+
+}
+
+
+/* =========================================
+   480px SCREEN
+========================================= */
+@media screen and (max-width:480px){
+
+  .news-wrapper{
+    width: 100%;
+    padding: 0 10px;
+    margin-bottom: 50px;
+  }
+
+  .small-title{
+    font-size: 10px;
+  }
+
+  .news-wrapper h2{
+    font-size: 20px;
+    margin-bottom: 18px;
+  }
+
+  .news-card{
+    padding: 0;
+  }
+
+  .img-wrap{
+    border-radius: 4px;
+  }
+
+  .img-wrap img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .date{
+    font-size: 13px;
+  }
+
+  .news-card h3{
+    font-size: 14px;
+    margin-bottom: 6px;
+    letter-spacing: 0.3px;
+  }
+
+  .desc{
+    font-size: 13px;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+  }
+
+  .nav-btn{
+    width: 28px;
+    height: 28px;
+    top: 35%;
+  }
+
+  .nav-btn svg{
+    font-size: 18px;
+  }
+
+}
